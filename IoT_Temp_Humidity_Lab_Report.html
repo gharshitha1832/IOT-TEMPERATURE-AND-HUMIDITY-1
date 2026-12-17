@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>IoT Lab Report - ESP32 DHT11 ThingSpeak</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 900px; margin: 32px auto; color: #0f172a; line-height: 1.6; padding: 0 20px; }
+  h1 { color: #0369a1; border-bottom: 2px solid #0284c7; padding-bottom: 8px; }
+  h2 { color: #0f172a; margin-top: 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+  th { background: #e0f2fe; }
+</style>
+</head>
+<body>
+  <h1>Experiment Report: IoT-Based Temperature and Humidity Monitoring System using ESP32, DHT11 and ThingSpeak</h1>
+  <p><strong>Student Name:</strong> N/A &nbsp;|&nbsp; <strong>ID / Roll No:</strong> N/A &nbsp;|&nbsp; <strong>Institution:</strong> N/A &nbsp;|&nbsp; <strong>Date:</strong> 2026-12-17</p>
+  <h2>1. Aim</h2>
+  <p>To design, simulate, and verify an IoT-based environmental monitoring system using the ESP32 microcontroller, DHT11 temperature &amp; humidity sensor, Wi-Fi connectivity, and ThingSpeak cloud analytics.</p>
+  <h2>2. Components Required</h2>
+  <ul>
+    <li>ESP32 DevKit V1 Microcontroller (3.3V logic, built-in Wi-Fi)</li>
+    <li>DHT11 Digital Temperature &amp; Humidity Sensor</li>
+    <li>400-Point Solderless Breadboard</li>
+    <li>Jumper Wires (VCC→3V3, GND→GND, DATA→GPIO 15)</li>
+    <li>ThingSpeak Cloud Channel (Simulation Mode)</li>
+  </ul>
+  <h2>3. Theory</h2>
+  <p>The DHT11 senses temperature via an NTC thermistor and relative humidity via a capacitive sensing element. It transmits a 40-bit digital signal over GPIO 15 to the ESP32. The ESP32 connects to Wi-Fi (Campus_IoT_Lab_2.4G) and sends HTTP GET requests to ThingSpeak Field 1 (Temperature) and Field 2 (Humidity).</p>
+  <h2>4. Procedure</h2>
+  <ol>
+    <li>Place ESP32, DHT11, and breadboard onto the workspace.</li>
+    <li>Connect DHT11 VCC to ESP32 3V3, GND to GND, and DATA to GPIO 15.</li>
+    <li>Connect simulated Wi-Fi and start the experiment.</li>
+    <li>Observe live readings, serial logs, and ThingSpeak graphs.</li>
+  </ol>
+  <h2>5. Observations Table (Latest 10 Samples)</h2>
+  <table>
+    <thead><tr><th>#</th><th>Timestamp</th><th>Temperature (°C)</th><th>Humidity (%)</th><th>Status</th></tr></thead>
+    <tbody><tr><td>1</td><td>09:59:44</td><td>29.5 °C</td><td>62%</td><td>OK</td></tr><tr><td>2</td><td>09:59:46</td><td>29.6 °C</td><td>63%</td><td>OK</td></tr><tr><td>3</td><td>09:59:49</td><td>29.3 °C</td><td>62%</td><td>OK</td></tr><tr><td>4</td><td>09:59:51</td><td>29.4 °C</td><td>62%</td><td>OK</td></tr><tr><td>5</td><td>09:59:54</td><td>29.3 °C</td><td>61%</td><td>OK</td></tr><tr><td>6</td><td>09:59:56</td><td>29.4 °C</td><td>61%</td><td>OK</td></tr><tr><td>7</td><td>09:59:59</td><td>29.3 °C</td><td>62%</td><td>OK</td></tr><tr><td>8</td><td>10:00:01</td><td>29.6 °C</td><td>62%</td><td>OK</td></tr><tr><td>9</td><td>10:00:04</td><td>29.6 °C</td><td>62%</td><td>OK</td></tr><tr><td>10</td><td>10:00:06</td><td>29.5 °C</td><td>62%</td><td>OK</td></tr></tbody>
+  </table>
+  <h2>6. Result</h2>
+  <p>Recorded 34 samples. Temperature ranged from 28.2°C to 29.6°C (Average: 29.3°C). Relative humidity ranged from 58% to 63% (Average: 62%).</p>
+  <h2>7. Applications</h2>
+  <p>Smart agriculture &amp; greenhouses, pharmaceutical cold-chain storage, server room thermal protection, warehouse mold prevention, and smart home HVAC automation.</p>
+  <h2>8. Conclusion</h2>
+  <p>The ESP32 and DHT11 successfully acquired real-time temperature and humidity data and published telemetry to the ThingSpeak cloud dashboard for live visualization and threshold alerting.</p>
+</body>
+</html>
